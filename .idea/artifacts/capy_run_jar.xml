@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="capy-run:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/capy_run_jar</output-path>
+    <root id="archive" name="capy-run.jar">
+      <element id="module-output" name="capy-run" />
+    </root>
+  </artifact>
+</component>
